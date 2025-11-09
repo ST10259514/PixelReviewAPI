@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# Firebase service account
+config/firebase-service-account.json
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional npm cache
+.npm
+
+# Optional coverage directory
+coverage/
+
+# Optional build outputs
+dist/
+build/
+
+# VS Code settings
+.vscode/
+
+# MacOS system files
+*.swp
+*.swo
